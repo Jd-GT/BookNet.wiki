@@ -1,5 +1,6 @@
 # Logo
 
+<img width="584" height="120" alt="imagen_2025-09-08_201233599-removebg-preview (1)" src="https://github.com/user-attachments/assets/2554db6d-ba4a-4ba1-824e-e2807f797326" />
 
 # Modelo verbal definitivo
 
