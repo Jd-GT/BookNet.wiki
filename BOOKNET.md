@@ -24,8 +24,10 @@ Administradores: responsables de la gestión del catálogo de libros, supervisi�
 
 Sistema de Pagos: encargado de procesar transacciones y calcular costos de envío.
 
-
-
-
-Beneficio de la Propuesta
+## Beneficio de la Propuesta
 BookNet brindará a los lectores una plataforma accesible y confiable para adquirir libros de manera rápida y segura, fomentando la interacción mediante reseñas y recomendaciones. Para los administradores, representará una herramienta robusta de gestión que asegura el control del inventario y la calidad del contenido. En conjunto, el proyecto busca fortalecer el mercado de libros en línea, acercando la lectura a más personas y garantizando una experiencia de compra eficiente y satisfactoria.
+
+
+# Diagrama de clases
+
+# Diagrama de arquitectura  
