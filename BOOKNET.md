@@ -57,8 +57,6 @@ Si la portada no carga (ruta mala, archivo faltante), muestra un placeholder en 
 Usa onerror en el <img>.
 Primera línea relevante (línea 54):
 <img src="{{ book.image.url }}" alt="{{ book.title }}" class="mb-3"
-El atributo que activa el fallback está en la línea 56:
-onerror="this.onerror=null; this.src='https://via.placeholder.com/260x260?text=Sin+imagen';"
 El bloque de imagen (con el if) va (aprox.) de la línea 52 a la 57.
 
 Extra que añadimos: badge con # de reseñas en el detalle
@@ -66,8 +64,8 @@ Archivo: shop/templates/shop/book_detail.html
 Empieza en la línea: 72 (sección “Reviews”)
 Línea del badge: 75
 Líneas clave:
-<div id="reviews" class="card p-3 shadow-sm mb-4">   {# línea 72 #}
-  <h3
-    Reviews
-    <span class="badge bg-secondary">{{ reviews|length }}</span>   {# línea 75 #}
-  h3>
+div id="reviews" class="card p-3 shadow-sm mb-4">   {línea 72}
+h3
+Reviews
+<span class="badge bg-secondary">{{ reviews|length }}</span>   {línea 75}
+h3
