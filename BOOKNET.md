@@ -72,3 +72,7 @@ h3
 Reviews
 <span class="badge bg-secondary">{{ reviews|length }}</span>   {línea 75}
 h3
+
+
+3) Edición de comentarios y registro de fecha y hora de publicación
+Descripción: Esta funcionalidad está disponible únicamente para usuarios registrados en la página web. Una vez realizado un comentario, aparecerá un botón que permitirá al usuario editarlo. Esto resulta útil en caso de que el usuario haya cometido un error en su comentario inicial o simplemente desee añadir información adicional. Además, se registra la fecha y hora de publicación del comentario, de modo que tanto el autor como otros usuarios puedan identificar en qué momento fue realizado o modificado.
