@@ -32,3 +32,37 @@ BookNet brindará a los lectores una plataforma accesible y confiable para adqui
 # Diagrama de clases
 
 # Diagrama de arquitectura  
+
+# Funcionalidades interesantes
+1) Contador de resultados + enlace “Limpiar”
+Archivo: shop/templates/shop/book_list.html
+Empieza en la línea: 25
+Qué hace:
+Si hay búsqueda, muestra: X resultados para "..." — Limpiar
+Si no hay búsqueda, muestra la cantidad total de libros.
+Primera línea del bloque (línea 25):
+{% if request.GET.q %}
+El bloque completo va (aprox.) de la línea 25 a la 33.
+
+2) Fallback de imagen (placeholder si falla la portada)
+Archivo: shop/templates/shop/book_list.html
+Empieza en la línea: 54
+Qué hace:
+Si la portada no carga (ruta mala, archivo faltante), muestra un placeholder en lugar del ícono roto.
+Usa onerror en el <img>.
+Primera línea relevante (línea 54):
+<img src="{{ book.image.url }}" alt="{{ book.title }}" class="mb-3"
+El atributo que activa el fallback está en la línea 56:
+onerror="this.onerror=null; this.src='https://via.placeholder.com/260x260?text=Sin+imagen';"
+El bloque de imagen (con el if) va (aprox.) de la línea 52 a la 57.
+
+Extra que añadimos: badge con # de reseñas en el detalle
+Archivo: shop/templates/shop/book_detail.html
+Empieza en la línea: 72 (sección “Reviews”)
+Línea del badge: 75
+Líneas clave:
+<div id="reviews" class="card p-3 shadow-sm mb-4">   {# línea 72 #}
+  <h3>
+    Reviews
+    <span class="badge bg-secondary">{{ reviews|length }}</span>   {# línea 75 #}
+  </h3>
