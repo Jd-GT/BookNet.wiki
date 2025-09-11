@@ -40,7 +40,7 @@ BookNet brindará a los lectores una plataforma accesible y confiable para adqui
 1) Contador de resultados + enlace “Limpiar”
 Archivo: shop/templates/shop/book_list.html
 Empieza en la línea: 25
-Qué hace:
+* Qué hace:
 Si hay búsqueda, muestra: X resultados para "..." — Limpiar
 Si no hay búsqueda, muestra la cantidad total de libros.
 Primera línea del bloque (línea 25):
@@ -55,7 +55,7 @@ Restaurar: mv "media/book_images/el-hobbit.jpg" "media/book_images/el-hobbit.jpg
 2) Fallback de imagen (placeholder si falla la portada)
 Archivo: shop/templates/shop/book_list.html
 Empieza en la línea: 54
-Qué hace:
+* Qué hace:
 Si la portada no carga (ruta mala, archivo faltante), muestra un placeholder en lugar del ícono roto.
 Usa onerror en el <img>.
 Primera línea relevante (línea 54):
