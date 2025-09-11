@@ -16,7 +16,7 @@ Carrito de Compras y Órdenes: los usuarios podrán añadir libros al carrito, m
 
 Reseñas de Productos: los usuarios podrán publicar y editar reseñas con calificaciones, fomentando la interacción y ayudando a otros clientes en su decisión de compra. Los administradores podrán eliminar reseñas inapropiadas.
 
-Procesamiento de Pagos y Envíos: incluirá el cálculo del total de la compra con gastos de envío según la región, además de procesar y cancelar transacciones, asegurando confiabilidad y transparencia.
+Procesamiento de Pagos: incluirá el cálculo del total de la compra, asegurando confiabilidad y transparencia.
 
 ## Actores Involucrados
 Usuarios: compradores que gestionan su perfil, exploran el catálogo, realizan pedidos y dejan reseñas.
