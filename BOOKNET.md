@@ -43,6 +43,11 @@ Si no hay búsqueda, muestra la cantidad total de libros.
 Primera línea del bloque (línea 25):
 {% if request.GET.q %}
 El bloque completo va (aprox.) de la línea 25 a la 33.
+Ej: ls media/book_images
+Renombrar una foto -> mv "media/book_images/el-hobbit.jpg" "media/book_images/el-hobbit.jpg.bak"
+Restaurar: mv "media/book_images/el-hobbit.jpg" "media/book_images/el-hobbit.jpg.bak"
+
+
 
 2) Fallback de imagen (placeholder si falla la portada)
 Archivo: shop/templates/shop/book_list.html
@@ -62,7 +67,7 @@ Empieza en la línea: 72 (sección “Reviews”)
 Línea del badge: 75
 Líneas clave:
 <div id="reviews" class="card p-3 shadow-sm mb-4">   {# línea 72 #}
-  <h3>
+  <h3
     Reviews
     <span class="badge bg-secondary">{{ reviews|length }}</span>   {# línea 75 #}
-  </h3>
+  h3>
