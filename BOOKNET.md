@@ -77,3 +77,9 @@ h3
 3) Edición de comentarios y registro de fecha y hora de publicación
 
 * Qué hace: Esta funcionalidad está disponible únicamente para usuarios registrados en la página web. Una vez realizado un comentario, aparecerá un botón que permitirá al usuario editarlo. Esto resulta útil en caso de que el usuario haya cometido un error en su comentario inicial o simplemente desee añadir información adicional. Además, se registra la fecha y hora de publicación del comentario, de modo que tanto el autor como otros usuarios puedan identificar en qué momento fue realizado o modificado.
+
+4) Creacion de historial de compras
+
+* Qué hace: Esta funcionalidad añade un botón llamado “My Orders” en la página principal, el cual permite a cada usuario acceder a un historial con todas las compras que haya realizado en la tienda. En esta sección se muestra un listado de pedidos, incluyendo la fecha de la compra, el precio total del pedido y el detalle de los libros adquiridos con su respectivo precio.
+
+De esta manera, los usuarios pueden consultar fácilmente sus transacciones anteriores, verificar los productos adquiridos y llevar un control de sus gastos dentro de la plataforma.
