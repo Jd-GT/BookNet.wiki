@@ -63,7 +63,8 @@ R9.2 Commits pequeños, claros y en imperativo.
 R9.3 Antes de push: git pull --rebase origin main para evitar merges innecesarios.
 R9.4 Si un push no sigue estas reglas, referir a esta Wiki y requerir cambios en el PR.
 
-Checklist rápido antes de subir
+
+### Checklist rápido antes de subir
 - Templates extienden shop/base.html.
 - Formularios POST con {% csrf_token %}.
 - Rutas nombradas y usadas con {% url %} / reverse().
