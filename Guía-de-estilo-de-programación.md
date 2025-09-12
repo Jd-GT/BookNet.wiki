@@ -1,12 +1,12 @@
 # Estándar adoptado
 
-Usamos PEP 8 como base, y automatizamos el formato con:
+### Usamos PEP 8 como base, y automatizamos el formato con:
 - Black (formateo de código Python)
 - isort (orden de imports)
 - Flake8 (linting)
 - djLint (formato/lint de templates Django)
 
-¿Cómo usarla en este proyecto?
+### ¿Cómo usarla en este proyecto?
 1. Instala herramientas (en tu venv):
 pip install black isort flake8 djlint pre-commit
 
@@ -57,7 +57,7 @@ repos:
       - id: djlint
         args: [--profile=django, --reformat]
 
-Activar:
+### Activar:
 pre-commit install
 
 Flujo antes de commitear:
@@ -66,7 +66,7 @@ black .
 flake8
 djlint shop/templates --reformat --lint
 
-Convenciones de estilo:
+### Convenciones de estilo:
 Python
 
 - Líneas: 88 caracteres.
@@ -88,14 +88,14 @@ def add_to_cart(user, book_id):
         CartItem: Updated or created cart item.
     """
 
-Templates (Django)
+### Templates (Django)
 - Siempre extends 'shop/base.html'.
 - Bloques mínimos: block title y block content.
 - Indentación de 2 espacios en HTML.
 - Evitar lógica compleja en templates: cálculos en vistas/modelos.
 - Usar {% url 'name' %} y no hardcodear rutas.
 
-Mensajes de commit / PRs
+### Mensajes de commit / PRs
 - Commit en imperativo:
 fix: corrige fallback de imagen en book_list
 - PRs con descripción breve y, si aplica, screenshots.
