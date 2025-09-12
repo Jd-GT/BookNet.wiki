@@ -1,5 +1,5 @@
 # Logo
-<img width="180" height="48" alt="image" src="https://github.com/user-attachments/assets/0cfad237-ae40-4991-b7fe-ae728de71ae8" />
+<img width="584" height="120" alt="imagen_2025-09-08_201233599-removebg-preview (1)" src="https://github.com/user-attachments/assets/2f712997-a362-4cca-8073-53d087c486df" />
 
 
 # Modelo verbal definitivo
@@ -83,3 +83,16 @@ h3
 * Qué hace: Esta funcionalidad añade un botón llamado “My Orders” en la página principal, el cual permite a cada usuario acceder a un historial con todas las compras que haya realizado en la tienda. En esta sección se muestra un listado de pedidos, incluyendo la fecha de la compra, el precio total del pedido y el detalle de los libros adquiridos con su respectivo precio.
 
 De esta manera, los usuarios pueden consultar fácilmente sus transacciones anteriores, verificar los productos adquiridos y llevar un control de sus gastos dentro de la plataforma.
+
+## Secciones más importantes de la aplicación
+1. Catálogo de libros (exploración, detalle y reseñas)
+Qué hace: lista el catálogo, permite buscar por título/autor, ver detalle de un libro y sus reseñas. Está en shop/urls.py
+<img width="856" height="44" alt="image" src="https://github.com/user-attachments/assets/febd7ff4-44fe-4c07-935a-13ed1f260486" />
+
+2. Autenticación y registro de usuarios
+Qué hace: login/logout con el sistema de Django y registro de usuarios. Está en bookstore/urls.py
+<img width="874" height="215" alt="image" src="https://github.com/user-attachments/assets/bae717d6-383f-47fa-97c1-a1e93e915bb9" />
+
+3. Carrito, checkout y órdenes
+Qué hace: agregar al carrito, actualizar/eliminar ítems, realizar checkout y ver histórico de pedidos. Está en shop/urls.py
+<img width="1066" height="152" alt="image" src="https://github.com/user-attachments/assets/ab445592-5e7a-427d-a58a-564e636787bc" />
