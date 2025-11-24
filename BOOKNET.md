@@ -100,3 +100,29 @@ Qué hace: login/logout con el sistema de Django y registro de usuarios. Está e
 3. Carrito, checkout y órdenes
 Qué hace: agregar al carrito, actualizar/eliminar ítems, realizar checkout y ver histórico de pedidos. Está en shop/urls.py
 <img width="1066" height="152" alt="image" src="https://github.com/user-attachments/assets/ab445592-5e7a-427d-a58a-564e636787bc" />
+
+
+##OTROS
+Pruebas unitarias:
+python manage.py test
+
+Información formato JSON: 
+http://127.0.0.1:8000/api/books-in-stock/
+
+servicio JSON,
+consumir un servicio JSON externo,
+Servicio JSON en /api/books-in-stock/,
+Vista para consumir servicio externo en /productos-aliados/,
+Plantilla mostrando los datos:
+http://127.0.0.1:8000/productos-aliados/
+
+
+
+Descargar pdf:
+http://127.0.0.1:8000/reportes/libros-stock/pdf/
+
+Descargar csv:
+http://127.0.0.1:8000/reportes/libros-stock/excel/
+
+Hay una interfaz (ReportGenerator).
+Hay dos implementaciones concretas (PdfReportGenerator, ExcelReportGenerator).
