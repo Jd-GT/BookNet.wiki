@@ -30,11 +30,13 @@ BookNet brindará a los lectores una plataforma accesible y confiable para adqui
 
 
 # Diagrama de clases
-<img width="933" height="647" alt="image" src="https://github.com/user-attachments/assets/cd84f305-6569-4072-8e80-8badc98e8244" />
+<img width="4014" height="1663" alt="Untitled diagram-2025-11-24-232316" src="https://github.com/user-attachments/assets/88f1cc58-87a6-4a46-8d1b-9750e8dc4153" />
 
 
 # Diagrama de arquitectura  
-<img width="1150" height="486" alt="image" src="https://github.com/user-attachments/assets/a70968ab-98c4-4d01-9f40-3c73c6942607" />
+<img width="2984" height="1691" alt="Untitled diagram-2025-11-24-233117" src="https://github.com/user-attachments/assets/2e454a9b-821f-4061-a246-56cba02e6ace" />
+
+
 
 # Funcionalidades interesantes
 1) Contador de resultados + enlace “Limpiar”
