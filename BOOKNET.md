@@ -34,7 +34,8 @@ BookNet brindará a los lectores una plataforma accesible y confiable para adqui
 
 
 # Diagrama de arquitectura  
-<img width="2984" height="1691" alt="Untitled diagram-2025-11-24-233117" src="https://github.com/user-attachments/assets/2e454a9b-821f-4061-a246-56cba02e6ace" />
+<img width="1077" height="611" alt="image" src="https://github.com/user-attachments/assets/5d5b5827-bebf-4a88-9d3e-a1274ab6851c" />
+
 
 
 
